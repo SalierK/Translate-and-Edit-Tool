@@ -5,7 +5,8 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
-| **[0.3.1](surum-notlari/0.3.1.md)** | 2026-12-02 | **İlk herkese açık sürüm.** Otomatik güncelleme (sürüm notlarıyla bildirim, isteğe bağlı güncelleme, SHA-256 doğrulama, `.onceki` yedeği); araç dosyaları exe'nin içinde ve kendiliğinden güncellenir. Editör: çeviri akışı (.txt/.docx → balonlara tıkla), balona Alt+tık, metin stilleri, tipografi (harf aralığı, ölçek, bükme), PSD/CBZ içe aktarma, metinleri .txt dışa verme, canlı denetimler (boş, küçük punto, İngilizce kalmış, stil sapması, üst üste binme) |
+| **[0.3.2](surum-notlari/0.3.2.md)** | 2026-12-02 | **Tek tıkla kurulum:** Kur düğmesi editörü ve çeviri aracını birlikte kurar (BallonsTranslator, Python, PyTorch, modeller, fontlar kendiliğinden iner); yarıda kalırsa kaldığı yerden sürer. Tek masaüstü kısayolu; editörden çeviri aracını açma |
+| [0.3.1](surum-notlari/0.3.1.md) | 2026-12-02 | **İlk herkese açık sürüm.** Otomatik güncelleme (sürüm notlarıyla bildirim, isteğe bağlı güncelleme, SHA-256 doğrulama, `.onceki` yedeği); araç dosyaları exe'nin içinde ve kendiliğinden güncellenir. Editör: çeviri akışı (.txt/.docx → balonlara tıkla), balona Alt+tık, metin stilleri, tipografi (harf aralığı, ölçek, bükme), PSD/CBZ içe aktarma, metinleri .txt dışa verme, canlı denetimler (boş, küçük punto, İngilizce kalmış, stil sapması, üst üste binme) |
 | 0.3.0 | 2026-11-29 | Photoshop araç ayrıntıları: akıllı kılavuzlar, serbest bozma/perspektif/bükme, yama aracı (Poisson, içerik duyarlı, ekran tonu), nokta/alan metin, manyetik kement, renk aralığı, geçmiş fırçası |
 | 0.2.2 | 2026-11-29 | Ayrıntılı belgeler; alan metni kutusu (8 tutamaç, sığdırma, taşma işareti) |
 | 0.2.1 | 2026-11-29 | Klasik arayüzde Düzenle yeni editörü açar (Ctrl+E) |

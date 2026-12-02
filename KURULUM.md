@@ -7,11 +7,7 @@ karşılaşılabilecek sorunları anlatır. Kaynak kod gerekmez: her şey tek bi
 
 - [0. Kısa yol: neden `C:\TR_Dizgi_Araci`](#0-kısa-yol-neden-ctr_dizgi_araci)
 - [1. Exe'yi indirip açmak](#1-exeyi-indirip-açmak)
-- [2. Araç dosyaları](#2-araç-dosyaları)
-- [3. BallonsTranslator](#3-ballonstranslator)
-- [4. Fontlar](#4-fontlar)
-- [5. Windows OCR dil paketi](#5-windows-ocr-dil-paketi)
-- [6. Kur ve kısayollar](#6-kur-ve-kısayollar)
+- [2. Tek tıkla kurulum](#2-tek-tıkla-kurulum)
 - [7. Merkez denetimleri tek tek](#7-merkez-denetimleri-tek-tek)
 - [8. Qwen3-VL (Ollama) — isteğe bağlı](#8-qwen3-vl-ollama--isteğe-bağlı)
 - [9. Üretken dolgu: ComfyUI + FLUX — isteğe bağlı](#9-üretken-dolgu-comfyui--flux--isteğe-bağlı)
@@ -36,71 +32,49 @@ OneDrive altına kurma.
 3. **TR Dizgi Merkezi** açılır ve bütün bileşenleri denetler. Tek dosya exe her açılışta kendini geçici klasöre
    açar; ilk pencere 10-25 sn sürebilir.
 
-## 2. Araç dosyaları
+## 2. Tek tıkla kurulum
 
-Python hattı (tespit, OCR, temizleme, dizgi), indirici, fontlar ve ayar örnekleri exe'nin **içinde** gelir.
-Merkez'deki **TR Dizgi aracı klasörü** satırı kırmızıysa:
+Merkez'in altındaki **Kur** düğmesi editörü ve çeviri aracını **birlikte** kurar. Basınca neyin indirileceğini ve
+toplam boyutu (ilk kurulumda ~4 GB) sorar; onaylayınca sırayla:
 
-- **Araç dosyalarını kur** → dosyalar `C:\TR_Dizgi_Araci` klasörüne açılır, Merkez bu yolu hatırlar.
-- Başka bir yerde zaten kuruluysa **Klasörü seç…** ile göster.
+| Adım | Ne olur | Nereden |
+|---|---|---|
+| 1 | Çeviri aracı dosyaları (Python hattı, indirici, fontlar, ayar örnekleri) `C:\TR_Dizgi_Araci` klasörüne açılır | exe'nin içinden |
+| 2 | BallonsTranslator (tespit, OCR, temizleme altyapısı) `C:\TR_Dizgi_Araci\BallonsTranslator` içine | GitHub (dmMaze/BallonsTranslator, v1.5.21) |
+| 3 | Gömülü Python 3.12 ve pip | python.org |
+| 4 | PyTorch (NVIDIA ekran kartı varsa CUDA, yoksa CPU) ve gerekli paketler | pytorch.org, PyPI |
+| 5 | Modeller: metin tespiti (ctd), OCR (mit48px), temizleme (LaMa) — SHA-256 ile doğrulanır | Hugging Face |
+| 6 | Dizgi fontları Windows'a (yalnız senin kullanıcın için; yönetici izni gerekmez) | araç klasörü |
+| 7 | Windows OCR İngilizce paketi — yalnız eksikse; Windows yönetici izni sorar, reddedersen atlanır | Windows Update |
+| 8 | Program `%LOCALAPPDATA%\Programs\TR Dizgi\` içine kopyalanır, kısayollar eklenir | — |
 
-Sonraki sürümlerde exe güncellenince bu dosyalar da ilk açılışta kendiliğinden yenilenir
-(bkz. [bölüm 11](#11-güncellemek-ve-geri-dönmek)).
+Kısayollar:
+- Masaüstü: **TR Dizgi** — editörü açar.
+- Başlat menüsü › **TR Dizgi** klasörü: **TR Dizgi** (editör), **TR Dizgi Çeviri Aracı** (indirme, tespit, çeviri,
+  toplu dizgi), **TR Dizgi Merkezi** (denetim, güncelleme).
+- Editörün içinden de: **Dosya › Çeviri aracını aç** ve **Dosya › TR Dizgi Merkezi**.
 
-## 3. BallonsTranslator
+İnternet hızına göre 10-40 dk sürer; satırda canlı ilerleme yazar. Yarıda kalırsa (bağlantı koptu, pencere kapandı)
+yeniden **Kur**'a bas: tamamlanan adımlar atlanır, kaldığı yerden sürer. İndirdiğin exe artık silinebilir;
+güncellemeler kurulu kopyaya gelir.
 
-Tespit, OCR, temizleme ve editörün metin çizimi/LaMa onarması BallonsTranslator'ın (BT) Python ortamını kullanır.
+> **Zaten BallonsTranslator kurulu mu?** `C:\TR_Dizgi_Araci\BallonsTranslator` içinde `ballontrans_pylibs_win\python.exe`
+> varsa yeniden indirilmez; yalnız eksik paket ve modeller tamamlanır. Başka bir yerdeyse `ayarlar.json` ›
+> `bt_klasoru` değerini değiştir. Araç klasörü başka yerdeyse Merkez'de **Klasörü seç…**
 
-1. [BallonsTranslator sürümleri](https://github.com/dmMaze/BallonsTranslator/releases) sayfasından Windows paketini
-   indir (araç **v1.5.21** ile denendi).
-2. Paketi **`C:\TR_Dizgi_Araci\BallonsTranslator\`** olarak aç. İçinde `ballontrans_pylibs_win\python.exe` olmalı.
-3. BT'yi bir kez aç; ayarlarda şu modülleri seç, modeller iner:
-   - Metin tespiti: **ctd**
-   - OCR: **mit48px**
-   - Temizleme (inpainter): **lama_large_512px**
-4. Merkez'de **↻ Yeniden denetle**. "Python ortamı" satırı yeşil olmalı.
-
-Denetim: `BallonsTranslator\data\models\` içinde `comictextdetector.pt` ve `lama_large_512px.ckpt` bulunmalı.
-Farklı bir yere koyduysan `C:\TR_Dizgi_Araci\ayarlar.json` › `bt_klasoru` değerini değiştir.
-
-Eksik Python paketleri için araç klasöründeki `BASLAT.bat` dosyasını bir kez çalıştırman yeter: eksikleri kurar,
-`ayarlar.json` dosyasını örnekten oluşturur. Sorun olursa `kurulum_kontrol.bat` her şeyi tek tek denetler.
-
-## 4. Fontlar
-
-`C:\TR_Dizgi_Araci\fontlar\` klasöründeki 5 font (Wild Words ×3, Anime Ace, Bangers) varsayılanlardır;
-`tum_fontlar.zip` 32 font içerir. Her birine çift tıkla → **Yükle** (tüm kullanıcılar için önerilir). Editör fontları
-bu klasörden de okur; Photoshop'ta düzenlenebilir PSD açmak için Windows'a kurulu olmaları gerekir.
-
-Hangi stilde hangi fontun kullanıldığı `stil_ayarlari.json` dosyasında yazar.
-
-## 5. Windows OCR dil paketi
-
-**Ayarlar › Saat ve dil › Dil ve bölge › Dil ekle › English (United States)**. BT'nin kaçırdığı konturlu yazıları
-bulan ikinci tarama bunu kullanır.
-
-## 6. Kur ve kısayollar
-
-Zorunlu satırların hepsi yeşil olunca Merkez'de **Kur** açılır:
-
-- Exe `%LOCALAPPDATA%\Programs\TR Dizgi\TR Dizgi.exe` konumuna kopyalanır.
-- Masaüstüne ve Başlat menüsüne üç kısayol eklenir:
-  - **TR Dizgi Editörü** — editörü açar (zorunlu denetim geçmezse Merkez açılır)
-  - **TR Dizgi Merkezi** — denetim ve kurulum ekranı
-  - **TR Dizgi (klasik araç)** — toplu indirme/çeviri/dizgi arayüzü
-
-İndirdiğin exe artık silinebilir; güncellemeler kurulu kopyaya gelir.
+Hangi stilde hangi fontun kullanıldığı `stil_ayarlari.json` dosyasında yazar; `fontlar\tum_fontlar.zip` 32 font içerir
+(isteğe bağlı, çift tıkla › Yükle).
 
 ## 7. Merkez denetimleri tek tek
 
 Merkez açılışta ve **↻ Yeniden denetle** ile şu denetimleri yapar. Kırmızı (✕) zorunlu bir eksik, sarı (!) isteğe
-bağlı bir eksik, yeşil (✓) hazır demektir. **Zorunluların hepsi yeşil olmadan Kur ve Editörü aç düğmeleri açılmaz.**
+bağlı bir eksik, yeşil (✓) hazır demektir. **Kur** kırmızıların hepsini kendisi tamamlar; zorunlular yeşil olmadan editör açılmaz.
 
 | # | Denetim | Zorunlu | Eksikse ne yapılır |
 |---|---|---|---|
-| 1 | **TR Dizgi aracı klasörü** | ✓ | **Araç dosyalarını kur** ya da **Klasörü seç…** (bölüm 2) |
-| 2 | **Python ortamı (BT)** | ✓ | BT'yi kur (bölüm 3), `BASLAT.bat` ile paketleri tamamla |
-| 3 | **Dizgi fontları** | ✓ | **Araç dosyalarını kur** fontları da getirir |
+| 1 | **TR Dizgi aracı klasörü** | ✓ | **Kur** ya da **Klasörü seç…** (bölüm 2) |
+| 2 | **Python ortamı (BT)** | ✓ | **Kur** (bölüm 2) |
+| 3 | **Dizgi fontları** | ✓ | **Kur** (bölüm 2) |
 | 4 | **Editör servisi** | ✓ | `%APPDATA%\tr-dizgi-editor\servis.log` dosyasına bak |
 | 5 | Boş disk alanı | | 20 GB altı uyarı, 5 GB altı kırmızı |
 | 6 | Ekran kartı | | NVIDIA sürücüsü; 8 GB altı FLUX için uyarı |
@@ -109,7 +83,7 @@ bağlı bir eksik, yeşil (✓) hazır demektir. **Zorunluların hepsi yeşil ol
 | 9 | ComfyUI | | **ComfyUI kur (~4 GB)** (bölüm 9) |
 | 10 | Hugging Face girişi | | **Anahtarla giriş…** (bölüm 9) |
 | 11 | FLUX 3 Image Klein (INT8) | | **FLUX indir (~11 GB)** — önce lisans kabulü |
-| 12 | NVIDIA çeviri anahtarı | | Klasik araç › Ayarlar (bölüm 10) |
+| 12 | NVIDIA çeviri anahtarı | | Çeviri aracı › Ayarlar (bölüm 10) |
 
 - **İndirme ve kurulum yalnız düğmeye basıp onay verince başlar.** Her düğme boyutu söyler; uzun işlerde satırda
   canlı ilerleme yazar.
@@ -142,8 +116,8 @@ Editör ComfyUI'yi ilk üretimde kendisi başlatır ve editör kapanınca kapat�
 
 ## 10. NVIDIA çeviri anahtarı — isteğe bağlı
 
-Yalnız klasik araçtaki **🌐 Çeviri asistanı** için. [build.nvidia.com](https://build.nvidia.com) → API anahtarı
-(`nvapi-…`). Klasik araç › Ayarlar'a gir. **Anahtarı kimseyle paylaşma.**
+Yalnız çeviri aracındaki **🌐 Çeviri asistanı** için. [build.nvidia.com](https://build.nvidia.com) → API anahtarı
+(`nvapi-…`). Çeviri aracı › Ayarlar'a gir. **Anahtarı kimseyle paylaşma.**
 
 ## 11. Güncellemek ve geri dönmek
 
@@ -162,7 +136,7 @@ Hangi sürümde ne değiştiği: [CHANGELOG.md](CHANGELOG.md).
 1. `C:\TR_Dizgi_Araci` klasörünü (BallonsTranslator dahil) yeni bilgisayarda **aynı kısa yola** kopyala.
 2. `ayarlar.json` › `seri_klasoru` yolunu düzelt.
 3. Fontları kur, Windows OCR dil paketini ekle.
-4. Exe'yi aç → denetimler → eksikleri kur → **Kur**.
+4. Exe'yi aç → **Kur** (var olanları atlar, eksikleri tamamlar).
 5. ComfyUI/FLUX ve Qwen'i yeniden indirmek yerine `C:\ComfyUI` ve `%USERPROFILE%\.ollama` klasörlerini de
    taşıyabilirsin.
 
@@ -172,7 +146,8 @@ Hangi sürümde ne değiştiği: [CHANGELOG.md](CHANGELOG.md).
 |---|---|---|
 | SmartScreen uyarısı | Exe imzasız | Ek bilgi › Yine de çalıştır |
 | `OSError: [WinError 206]` / DLL yüklenemiyor | Yol çok uzun | Aracı `C:\TR_Dizgi_Araci`'ye taşı |
-| "Python ortamı" kırmızı, `No module named …` | BT paketi eksik | `BASLAT.bat` ya da `kurulum_kontrol.bat` |
+| "Python ortamı" kırmızı, `No module named …` | Paket eksik ya da kurulum yarıda kaldı | Merkez › **Kur** (eksikleri tamamlar) |
+| Kur "indirilemedi" / "pip başarısız" | Bağlantı koptu, güvenlik duvarı | Yeniden **Kur**: kaldığı yerden sürer |
 | "Editör servisi" kırmızı | Servis açılmadı | `servis.log`; 8790 portunu kullanan başka program |
 | "başka sürüm servis açık" | Eski editör penceresi açık | Kapat, Merkez'de yeniden denetle |
 | Editör siyah ekran / "GPU başlatılamadı" | WebGL2 yok, eski sürücü | Ekran kartı sürücüsünü güncelle |
