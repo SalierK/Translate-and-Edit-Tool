@@ -4,7 +4,7 @@ Katmanlı, GPU hızlandırmalı manga/webtoon düzenleyicisi. Bütün bölümü 
 temizliği, metinleri, balonları, efektleri ve AI düzeltmeleri ayrı katmanlardadır. Kaydettiğinde klasik dizgi
 aracının dosyalarını günceller, ayrıca bütün katmanları `.tdz` projesi olarak saklar.
 
-Sürüm 0.3.0 için yazılmıştır; 0.4.0'daki yenilikler [sürüm notlarında](../surum-notlari/0.4.0.md). Kurulum: [KURULUM.md](../KURULUM.md). Hızlı tanıtım: [README.md](../README.md).
+Sürüm 0.3.0 için yazılmıştır; 0.3.1'deki yenilikler [sürüm notlarında](../surum-notlari/0.3.1.md). Kurulum: [KURULUM.md](../KURULUM.md). Hızlı tanıtım: [README.md](../README.md).
 v0.3.0'daki araç ayrıntıları (şartname Bölüm II: Taşı / Yama / Metin Kutusu durum makineleri ve diğer araçlara
 taşınan benzer davranışlar) [6.1](#61-taşı-aracı-v-ayrıntıları), [6.2](#62-yama-aracı-j),
 [6.3](#63-diğer-araçların-ayrıntıları) ve [7](#7-metin) bölümlerindedir.
