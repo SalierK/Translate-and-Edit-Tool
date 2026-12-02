@@ -1,0 +1,16 @@
+# Sürüm geçmişi
+
+İndirilebilir sürümler: [Releases](../../releases). Her sürümün ayrıntılı notları [surum-notlari/](surum-notlari/)
+klasöründedir. 0.4.0'dan önceki sürümler yalnız geliştirme aşamasında kullanıldı; exe olarak yayınlanmadı.
+
+| Sürüm | Tarih | Öne çıkanlar |
+|---|---|---|
+| **[0.4.0](surum-notlari/0.4.0.md)** | 2026-12-02 | **İlk herkese açık sürüm.** Otomatik güncelleme (sürüm notlarıyla bildirim, isteğe bağlı güncelleme, SHA-256 doğrulama, `.onceki` yedeği); araç dosyaları exe'nin içinde ve kendiliğinden güncellenir. Editör: çeviri akışı (.txt/.docx → balonlara tıkla), balona Alt+tık, metin stilleri, tipografi (harf aralığı, ölçek, bükme), PSD/CBZ içe aktarma, metinleri .txt dışa verme, canlı denetimler (boş, küçük punto, İngilizce kalmış, stil sapması, üst üste binme) |
+| 0.3.0 | 2026-11-29 | Photoshop araç ayrıntıları: akıllı kılavuzlar, serbest bozma/perspektif/bükme, yama aracı (Poisson, içerik duyarlı, ekran tonu), nokta/alan metin, manyetik kement, renk aralığı, geçmiş fırçası |
+| 0.2.2 | 2026-11-29 | Ayrıntılı belgeler; alan metni kutusu (8 tutamaç, sığdırma, taşma işareti) |
+| 0.2.1 | 2026-11-29 | Klasik arayüzde Düzenle yeni editörü açar (Ctrl+E) |
+| 0.2.0 | 2026-11-29 | Tek exe: TR Dizgi Kurulum Merkezi (denetim, onaylı kurulum, kısayollar) |
+| 0.1.17 – 0.1.19 | 2026-11-28 | Üretken dolgu (FLUX 3 Image Klein, yerel ComfyUI) |
+| 0.1.16 | 2026-11-28 | Qwen3-VL ile kalan yazı bulma ve sayfa kontrolü; webtoon dilimleyici |
+| 0.1.10 – 0.1.15 | 2026-11-28 | Yeni katmanlı editör (seçim, rötuş, dolgu, ayar katmanları, efektler, balon temizleme, toplu işlem, eklentiler) |
+| 0.1.0 – 0.1.9 | 2026-11-21 → 28 | Klasik araç: indirici (MangaDex, comix.to), tespit/OCR/temizleme, Türkçe dizgi, kılavuz, Qwen desteği, uzak çalıştırma |
