@@ -48,11 +48,12 @@ toplam boyutu (ilk kurulumda ~4 GB) sorar; onaylayınca sırayla:
 | 7 | Windows OCR İngilizce paketi — yalnız eksikse; Windows yönetici izni sorar, reddedersen atlanır | Windows Update |
 | 8 | Program `%LOCALAPPDATA%\Programs\TR Dizgi\` içine kopyalanır, kısayollar eklenir | — |
 
-Kısayollar:
-- Masaüstü: **TR Dizgi** — editörü açar.
-- Başlat menüsü › **TR Dizgi** klasörü: **TR Dizgi** (editör), **TR Dizgi Çeviri Aracı** (indirme, tespit, çeviri,
-  toplu dizgi), **TR Dizgi Merkezi** (denetim, güncelleme).
-- Editörün içinden de: **Dosya › Çeviri aracını aç** ve **Dosya › TR Dizgi Merkezi**.
+Kısayol: masaüstünde ve Başlat menüsünde tek **TR Dizgi**. Uygulama tek penceredir, üstte üç sekme vardır:
+- **Çeviri aracı** (Ctrl+1): projeler, bölüm indirme, tespit + OCR + dizgi, Qwen, uzak bilgisayar, PSD, çeviri asistanı.
+- **Editör** (Ctrl+2): katmanlı düzenleme. Çeviri aracındaki **✎ Düzenle** bölümü burada o sayfadan açar.
+- **Merkez** (Ctrl+3): denetim, kurulum, güncelleme.
+
+0.4.0'dan önceki bir sürümden güncellediysen Merkez › **Kur**'a bir kez bas: eski ayrı kısayollar temizlenir.
 
 İnternet hızına göre 10-40 dk sürer; satırda canlı ilerleme yazar. Yarıda kalırsa (bağlantı koptu, pencere kapandı)
 yeniden **Kur**'a bas: tamamlanan adımlar atlanır, kaldığı yerden sürer. İndirdiğin exe artık silinebilir;
@@ -83,7 +84,7 @@ bağlı bir eksik, yeşil (✓) hazır demektir. **Kur** kırmızıların hepsin
 | 9 | ComfyUI | | **ComfyUI kur (~4 GB)** (bölüm 9) |
 | 10 | Hugging Face girişi | | **Anahtarla giriş…** (bölüm 9) |
 | 11 | FLUX 3 Image Klein (INT8) | | **FLUX indir (~11 GB)** — önce lisans kabulü |
-| 12 | NVIDIA çeviri anahtarı | | Çeviri aracı › Ayarlar (bölüm 10) |
+| 12 | NVIDIA çeviri anahtarı | | Çeviri asistanı penceresi (bölüm 10) |
 
 - **İndirme ve kurulum yalnız düğmeye basıp onay verince başlar.** Her düğme boyutu söyler; uzun işlerde satırda
   canlı ilerleme yazar.
@@ -117,7 +118,7 @@ Editör ComfyUI'yi ilk üretimde kendisi başlatır ve editör kapanınca kapat�
 ## 10. NVIDIA çeviri anahtarı — isteğe bağlı
 
 Yalnız çeviri aracındaki **🌐 Çeviri asistanı** için. [build.nvidia.com](https://build.nvidia.com) → API anahtarı
-(`nvapi-…`). Çeviri aracı › Ayarlar'a gir. **Anahtarı kimseyle paylaşma.**
+(`nvapi-…`). Çeviri aracı › bir proje › **🌐 Çeviri asistanı** penceresindeki **NVIDIA anahtarı** kutusuna yapıştır → **Kaydet ve dene**. **Anahtarı kimseyle paylaşma.**
 
 ## 11. Güncellemek ve geri dönmek
 

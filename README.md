@@ -3,7 +3,7 @@
 Manga, manhwa ve webtoon sayfalarındaki İngilizce yazıları silen, Türkçe çeviriyi balonlara yerleştiren ve
 sonucu Photoshop'a girmeden son haline getirmeni sağlayan Windows masaüstü aracı.
 
-**Son sürüm: 0.3.3** · Windows 10/11 (64-bit) · NVIDIA ekran kartı önerilir
+**Son sürüm: 0.4.0** · Windows 10/11 (64-bit) · NVIDIA ekran kartı önerilir
 
 **[⬇ İndir (Releases)](../../releases/latest)** · [Kurulum](KURULUM.md) · [Editör kılavuzu](docs/EDITOR.md) · [Sürüm geçmişi](CHANGELOG.md)
 
@@ -42,7 +42,7 @@ Tam liste: [docs/EDITOR.md](docs/EDITOR.md)
 2. Exe'yi aç → **TR Dizgi Merkezi** bütün bileşenleri denetler.
 3. **Kur** → editör ve çeviri aracı birlikte kurulur: BallonsTranslator, Python ortamı, modeller ve fontlar kendiliğinden
    indirilir (~4 GB, bir kez). Bitince masaüstünde **TR Dizgi** kısayolu olur.
-4. **Editörü aç**. Çeviri aracı editörde **Dosya › Çeviri aracını aç** ya da Başlat menüsünden açılır.
+4. **TR Dizgi**'yi aç: tek pencere, üstte üç sekme — **Çeviri aracı** (indir, tespit, çeviri, dizgi), **Editör**, **Merkez** (Ctrl+1/2/3).
 
 Adım adım anlatım ve sorun giderme: **[KURULUM.md](KURULUM.md)**
 
