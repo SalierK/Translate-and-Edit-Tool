@@ -52,7 +52,7 @@ varken kapatmaya çalışırsan sorar.
 ## 2. Ekran düzeni
 
 ```
-┌ Menü: Dosya · Düzen · Katman · Seç · Filtre · AI · Görünüm · Yardım ─────────── bölüm — sayfa · N kaydedilmedi ┐
+┌ Menü: Dosya · Düzen · Katman · Seç · Filtre · AI · Görünüm · Pencere · Yardım ─ bölüm — sayfa · N kaydedilmedi ┐
 ├ Seçenek çubuğu: seçili aracın ayarları ─────────────────────────────────────────────── araç ipucu ────────────┤
 │Araç│Sayfa  │                                                                    │ Gezgin                       │
 │çubu│şeridi │                       TUVAL (bütün bölüm tek şerit)                │ Özellikler (metin/şekil/fx…) │
@@ -62,6 +62,12 @@ varken kapatmaya çalışırsan sorar.
 ```
 
 - **Tab** bütün panelleri gizler/gösterir, **F11** tam ekran, **F12** geliştirici araçları.
+- **Paneller taşınabilir (Photoshop gibi):** panel başlığından tutup sürükle — kenar çubuğunda yer değiştirir, sol/sağ
+  çubuğa geçer (mor çizgi bırakılacak yeri gösterir); tuvalin üstüne bırakılırsa **yüzen pencere** olur (başlığından
+  taşınır, sağ alt köşesinden boyutlanır, ✕ ile kapanır; kenar çubuğuna sürükleyince yeniden yerleşir). Sayfa şeridi de
+  **Sayfalar** paneli olarak taşınabilir. Kenar çubuğunun genişliği iç kenarından sürüklenir. Başlığa sağ tık: ayrı pencere
+  yap · sağa/sola yerleştir · kapat. **Pencere** menüsü panelleri açar/kapatır, **Çalışma alanını sıfırla** ilk düzene
+  döndürür. Düzen hatırlanır.
 - Sayı alanları Photoshop'taki gibi **etiketinden sürüklenerek** değişir (Shift: 10 kat, Alt: 1/10).
 - Sol sayfa şeridinde sarı nokta = kaydedilmemiş sayfa.
 
