@@ -5,6 +5,7 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.15](surum-notlari/0.4.15.md)** | 2026-12-06 | **Metni tek yönde esnetme ve eğme** — kenar tutamacı tek yönde esnetir, Ctrl+kenar eğer; döndürme ve Ctrl+köşe ile birlikte Photoshop'taki gibi serbest; yazı düzenlenebilir kalır |
 | **[0.4.14](surum-notlari/0.4.14.md)** | 2026-12-06 | **Ctrl+köşe artık döndürmüyor** — Ctrl basılıyken köşenin çevresi de esnetir; köşeyi tam tutturmak gerekmez (Taşıma aracı, metin aracı, resim katmanları) |
 | **[0.4.13](surum-notlari/0.4.13.md)** | 2026-12-06 | **Metin aracında Ctrl+köşe ile esnetme** — sarı kutunun köşesi Ctrl ile çekilince yazı esner, metin düzenlenebilir kalır; kutu + punto ölçekleme Ctrl+Alt+köşeye taşındı |
 | **[0.4.12](surum-notlari/0.4.12.md)** | 2026-12-06 | **Metin kutusunu köşeden bozma** — Taşıma aracında Ctrl+köşe; metin düzenlenebilir kalır, yazı değişse de bozma korunur. **Dikey yazı** — sütunlar soldan sağa; fareyle imleç ve seçim çalışır |
