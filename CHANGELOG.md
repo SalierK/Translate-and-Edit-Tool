@@ -5,6 +5,7 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.13](surum-notlari/0.4.13.md)** | 2026-12-06 | **Metin aracında Ctrl+köşe ile esnetme** — sarı kutunun köşesi Ctrl ile çekilince yazı esner, metin düzenlenebilir kalır; kutu + punto ölçekleme Ctrl+Alt+köşeye taşındı |
 | **[0.4.12](surum-notlari/0.4.12.md)** | 2026-12-06 | **Metin kutusunu köşeden bozma** — Taşıma aracında Ctrl+köşe; metin düzenlenebilir kalır, yazı değişse de bozma korunur. **Dikey yazı** — sütunlar soldan sağa; fareyle imleç ve seçim çalışır |
 | **[0.4.11](surum-notlari/0.4.11.md)** | 2026-12-06 | **Taşıma aracı** — Ctrl ile köşeden sürükleyince serbest bozma, "Dönüştürme denetimleri" kapalıyken de. **Dikey yazı** — metin aracında Yatay/Dikey düğmesi; çok sütunlu, sütunlar sağdan sola; PSD'ye dikey metin olarak gider |
 | **[0.4.10](surum-notlari/0.4.10.md)** | 2026-12-05 | **Üretken dolguda ton uyuşmazlığı giderildi** — küçük seçimde kenarda gri dikdörtgen kalmaz. Yeni hazır istem: **"Boş/lekeli yamayı yeniden çiz (saç, çizgi)"**. **Dışa aktarma** — "Hedef KB" kaliteyi artık en fazla 60'a indirir (eskiden 10), hedef tutmazsa uyarır |
