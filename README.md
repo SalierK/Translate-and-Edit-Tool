@@ -3,7 +3,7 @@
 Manga, manhwa ve webtoon sayfalarındaki İngilizce yazıları silen, Türkçe çeviriyi balonlara yerleştiren ve
 sonucu Photoshop'a girmeden son haline getirmeni sağlayan Windows masaüstü aracı.
 
-**Son sürüm: 0.4.16** · Windows 10/11 (64-bit) · NVIDIA ekran kartı önerilir
+**Son sürüm: 0.4.19** · Windows 10/11 (64-bit) · NVIDIA ekran kartı önerilir
 
 **[⬇ İndir (Releases)](../../releases/latest)** · [Kurulum](KURULUM.md) · [Editör kılavuzu](docs/EDITOR.md) · [Sürüm geçmişi](CHANGELOG.md)
 

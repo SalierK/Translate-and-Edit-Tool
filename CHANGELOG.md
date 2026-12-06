@@ -5,6 +5,9 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.19](surum-notlari/0.4.19.md)** | 2026-12-06 | **LaMa tek katmanda, araç başına fırça boyutu** — AI onarımları tek "AI onarım" katmanına yazılır; fırça/silgi/LaMa boyutları ayrı ve 1 px'e kadar serbest; Shift/Ctrl ile çoklu katman seçimi ve Birleştir düğmesi |
+| **[0.4.18](surum-notlari/0.4.18.md)** | 2026-12-06 | **Çeviri aracında canlı ilerleme** — biten sayfalar hemen görünür, işlenen sayfa turuncu çerçeveyle gösterilir |
+| **[0.4.17](surum-notlari/0.4.17.md)** | 2026-12-06 | **Taşıma aracında tek taraf değişimi yalnız Ctrl ile** — Ctrl'siz kenar ve köşe orantılı ölçekler; tek kenar esnetme/eğme ve tek köşe bozma Ctrl ister |
 | **[0.4.16](surum-notlari/0.4.16.md)** | 2026-12-06 | **Esnetilmiş/eğilmiş metinde 8 tutamaç** — kenar tutamaçları kaybolmaz (eşit esnetme Alt+kenar), metin aracı eğik yazıda doğru çalışır, bozma çizimi dikişsiz |
 | **[0.4.15](surum-notlari/0.4.15.md)** | 2026-12-06 | **Metni tek yönde esnetme ve eğme** — kenar tutamacı tek yönde esnetir, Ctrl+kenar eğer; döndürme ve Ctrl+köşe ile birlikte Photoshop'taki gibi serbest; yazı düzenlenebilir kalır |
 | **[0.4.14](surum-notlari/0.4.14.md)** | 2026-12-06 | **Ctrl+köşe artık döndürmüyor** — Ctrl basılıyken köşenin çevresi de esnetir; köşeyi tam tutturmak gerekmez (Taşıma aracı, metin aracı, resim katmanları) |
