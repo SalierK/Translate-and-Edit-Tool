@@ -5,6 +5,19 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.32](surum-notlari/0.4.32.md)** | 2026-12-09 | **Önizlemeler gözle kayıpsız** |
+| **[0.4.31](surum-notlari/0.4.31.md)** | 2026-12-08 | **JPG çıktılarında kalite kaybı giderildi** |
+| **[0.4.30](surum-notlari/0.4.30.md)** | 2026-12-08 | **Her aracın ayarı kendine özgü** |
+| **[0.4.29](surum-notlari/0.4.29.md)** | 2026-12-08 | **Araç ayarları paneli (Photoshop gibi)** |
+| **[0.4.28](surum-notlari/0.4.28.md)** | 2026-12-08 | **Dışa aktarma takılması düzeltildi** |
+| **[0.4.27](surum-notlari/0.4.27.md)** | 2026-12-08 | **Paneller birbirine kenetleniyor (Photoshop gibi)** |
+| **[0.4.26](surum-notlari/0.4.26.md)** | 2026-12-08 | **Menüler toparlandı (Photoshop düzeni)** |
+| **[0.4.25](surum-notlari/0.4.25.md)** | 2026-12-08 | **Aynı anda birden çok proje (Photoshop gibi sekmeler)** |
+| **[0.4.24](surum-notlari/0.4.24.md)** | 2026-12-08 | **Photoshop katman mimarisi** |
+| **[0.4.23](surum-notlari/0.4.23.md)** | 2026-12-08 | **Gruplu araç kutusu (Photoshop gibi)** |
+| **[0.4.22](surum-notlari/0.4.22.md)** | 2026-12-08 | **Taşıma aracı: Photoshop'un bütün seçenekleri** |
+| **[0.4.21](surum-notlari/0.4.21.md)** | 2026-12-07 | **Photoshop Karakter paneli** |
+| **[0.4.20](surum-notlari/0.4.20.md)** | 2026-12-07 | **Bir metin kutusunda birden çok font, boyut ve renk** |
 | **[0.4.19](surum-notlari/0.4.19.md)** | 2026-12-06 | **LaMa tek katmanda, araç başına fırça boyutu** — AI onarımları tek "AI onarım" katmanına yazılır; fırça/silgi/LaMa boyutları ayrı ve 1 px'e kadar serbest; Shift/Ctrl ile çoklu katman seçimi ve Birleştir düğmesi |
 | **[0.4.18](surum-notlari/0.4.18.md)** | 2026-12-06 | **Çeviri aracında canlı ilerleme** — biten sayfalar hemen görünür, işlenen sayfa turuncu çerçeveyle gösterilir |
 | **[0.4.17](surum-notlari/0.4.17.md)** | 2026-12-06 | **Taşıma aracında tek taraf değişimi yalnız Ctrl ile** — Ctrl'siz kenar ve köşe orantılı ölçekler; tek kenar esnetme/eğme ve tek köşe bozma Ctrl ister |
