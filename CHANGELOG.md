@@ -5,6 +5,8 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.39](surum-notlari/0.4.39.md)** | 2026-12-09 | **Alan metni Photoshop gibi: Enter korunur, yazarken satır kırılır, kutu boyutlanınca punto sabit ve taşan yazı saklanır (kırmızı +), taşan metin üstten gösterilir; eski "punto küçülsün" seçenek** |
+| **[0.4.38](surum-notlari/0.4.38.md)** | 2026-12-09 | **Serbest bozma / perspektif canlı önizlemesi GPU'da (homografi, perspektif-doğru doku eşleme)** |
 | **[0.4.37](surum-notlari/0.4.37.md)** | 2026-12-09 | **Serbest bozma / perspektif piksel-hassas (homografi, dikişsiz); ters / kesişen dörtgen engeli; bozmadan sonra taşı ve ölçekle; Ctrl+T içinde Ctrl+Z ve Sıfırla** |
 | **[0.4.36](surum-notlari/0.4.36.md)** | 2026-12-09 | **Sıvılaştır; yarım ton (tram), mozaik, radyal bulanıklık, gölgeler/vurgular, hız çizgileri filtreleri** |
 | **[0.4.35](surum-notlari/0.4.35.md)** | 2026-12-09 | **Yeni ayar katmanları (Pozlama, Canlılık, Renk dengesi, Fotoğraf filtresi, Kanal karıştırıcı, Degrade eşleme), otomatik ton/kontrast/renk** |
