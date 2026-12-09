@@ -5,6 +5,8 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.34](surum-notlari/0.4.34.md)** | 2026-12-09 | **Yazım ve noktalama denetimi, Eylemler, Glifler ve Bilgi panelleri** |
+| **[0.4.33](surum-notlari/0.4.33.md)** | 2026-12-09 | **Her araca özel ayar paneli ve fırça dinamikleri** |
 | **[0.4.32](surum-notlari/0.4.32.md)** | 2026-12-09 | **Önizlemeler gözle kayıpsız** |
 | **[0.4.31](surum-notlari/0.4.31.md)** | 2026-12-08 | **JPG çıktılarında kalite kaybı giderildi** |
 | **[0.4.30](surum-notlari/0.4.30.md)** | 2026-12-08 | **Her aracın ayarı kendine özgü** |
