@@ -5,6 +5,7 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.36](surum-notlari/0.4.36.md)** | 2026-12-09 | **Sıvılaştır; yarım ton (tram), mozaik, radyal bulanıklık, gölgeler/vurgular, hız çizgileri filtreleri** |
 | **[0.4.35](surum-notlari/0.4.35.md)** | 2026-12-09 | **Yeni ayar katmanları (Pozlama, Canlılık, Renk dengesi, Fotoğraf filtresi, Kanal karıştırıcı, Degrade eşleme), otomatik ton/kontrast/renk** |
 | **[0.4.34](surum-notlari/0.4.34.md)** | 2026-12-09 | **Yazım ve noktalama denetimi, Eylemler, Glifler ve Bilgi panelleri** |
 | **[0.4.33](surum-notlari/0.4.33.md)** | 2026-12-09 | **Her araca özel ayar paneli ve fırça dinamikleri** |
