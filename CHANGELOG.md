@@ -5,6 +5,8 @@ klasöründedir. 0.3.1'den önceki sürümler yalnız geliştirme aşamasında k
 
 | Sürüm | Tarih | Öne çıkanlar |
 |---|---|---|
+| **[0.4.42](surum-notlari/0.4.42.md)** | 2026-12-10 | **Ctrl+sürükle denetimler kapalıyken yeniden taşır; Metin aracı panelinde seçili metnin bütün ayarları ve genişletilmiş yeni metin ayarları; Kurşun kalemde kenar yumuşatma** |
+| **[0.4.41](surum-notlari/0.4.41.md)** | 2026-12-10 | **Taşıma aracı düzeltmeleri (şekilde eğme / döndürme korunur, bozma sonrası kenar, ortadan sürükleme taşır) ve 85 testlik test seti** |
 | **[0.4.40](surum-notlari/0.4.40.md)** | 2026-12-09 | **Yeni bölüm uyarısı: projenin indirildiği site denetlenir, klasörde olmayan yeni bölüm çıkınca bildirim + kart + rozet (proje ayarlarından kapatılır); MangaDex çoklu bölüm indirme düzeltmesi** |
 | **[0.4.39](surum-notlari/0.4.39.md)** | 2026-12-09 | **Alan metni Photoshop gibi: Enter korunur, yazarken satır kırılır, kutu boyutlanınca punto sabit ve taşan yazı saklanır (kırmızı +), taşan metin üstten gösterilir; eski "punto küçülsün" seçenek** |
 | **[0.4.38](surum-notlari/0.4.38.md)** | 2026-12-09 | **Serbest bozma / perspektif canlı önizlemesi GPU'da (homografi, perspektif-doğru doku eşleme)** |
